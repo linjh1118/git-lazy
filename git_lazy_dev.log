@@ -1,0 +1,31 @@
+git-lazy 工具开发完成。项目结构如下：
+
+```
+git-lazy/
+├── git_lazy/
+│   ├── __init__.py      # 版本信息
+│   └── cli.py           # 主程序
+├── setup.py             # 安装配置
+└── README.md            # 使用文档
+```
+
+**功能特点：**
+- `-m/--message`: 自定义 commit message（默认用时间戳）
+- `-a/--all`: 添加所有文件（git add -A）
+- `-p/--push`: commit 后自动 push
+- `-s/--status`: 只显示状态
+- 支持指定文件列表
+- 彩色输出 ✓/→/⚠/✗
+- 提供 `git-lazy` 和 `gl` 两个命令
+
+**安装方式：**
+```bash
+cd git-lazy
+pip3 install .       # 正式安装
+pip3 install -e .    # 开发模式
+```
+
+**注意：** 如果安装后无法直接使用 `git-lazy` 命令，需要将 Python 用户 bin 目录添加到 PATH：
+```bash
+export PATH="$HOME/Library/Python/3.9/bin:$PATH"
+```
